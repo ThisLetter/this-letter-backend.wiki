@@ -5,14 +5,13 @@ Welcome to the this-letter-backend wiki!
 ## 사용된 기술 
 ### Nest.js
 Node.js의 프레임 워크 중 하나이며 typescript를 기본으로 하고 있는 프레임 워크이다.
-<a herf="">Nest.js</a>
+[Nest.js]()
 
 ### MYSQL
 SQL 데이터 베이스 중 하나이며 RDS가 지원하고 있는 데이터베이스 중 하나
-<a herf="">MYSQL</a>
+[MYSQL]()
 RDS로 데이터베이스 지원하고 있는 MYSQL, Oracle, PostgreSQL, MS SQL 중 하나를 선택해야 했다.
 
 ### Jest
 테스트 모듈 중 하나로서  Nest.js에서 포함하고 있는 테스트 모듈이다.
-<a herf="">Jest</a>
-
+[Jest]()
